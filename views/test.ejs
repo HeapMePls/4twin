@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title><%= test.title %></title>
+  <link rel="stylesheet" href="/styles.css" />
+  <style>
+    .question-card { border: 1px solid #ddd; border-radius: 12px; padding: 16px; margin-top: 20px; }
+    .answers { margin-top: 12px; }
+    .answers label.option {
+      display: block; padding: 8px 10px; margin: 6px 0; cursor: pointer;
+      border: 1px solid #e1e1e1; border-radius: 10px; user-select: none;
+    }
+    .controls { margin-top: 16px; display: flex; gap: 8px; }
+    .muted { opacity: 0.7; }
+
+    /* Feedback highlighting */
+    .option.correct          { background: #e6ffed; border-color: #34c759; }   /* chosen correct */
+    .option.incorrect-chosen { background: #ffecec; border-color: #ff3b30; }   /* chosen but wrong */
+    .option.correct-missed   { background: #fff9e6; border-color: #ffcc00; }   /* not chosen but correct */
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1><%= test.title %></h1>
+    <div id="status" class="muted">Loading questions…</div>
+
+    <div id="card" class="question-card" hidden>
+      <div id="qMeta" class="muted"></div>
+      <h2 id="qText"></h2>
+      <div id="answers" class="answers"></div>
+
+      <div class="controls">
+        <button id="prevBtn">Prev</button>
+        <button id="submitBtn">Submit</button>
+        <button id="nextBtn" disabled>Next</button>
+        <a href="/" style="margin-left:auto">← Back to index</a>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    (async function () {
+      const testId = "<%= test.id %>";
+      const statusEl  = document.getElementById('status');
+      const cardEl    = document.getElementById('card');
+      const qMetaEl   = document.getElementById('qMeta');
+      const qTextEl   = document.getElementById('qText');
+      const answersEl = document.getElementById('answers');
+      const prevBtn   = document.getElementById('prevBtn');
+      const submitBtn = document.getElementById('submitBtn');
+      const nextBtn   = document.getElementById('nextBtn');
+
+      let data = null;
+      let idx = 0;
+
+      // Persist per-question results when navigating
+      const progress = new Map(); // idx -> { selected: string[], correct: boolean }
+
+      function bySetEquality(arrA, arrB) {
+        if (arrA.length !== arrB.length) return false;
+        const setA = new Set(arrA);
+        for (const v of arrB) if (!setA.has(v)) return false;
+        return true;
+      }
+
+      function getSelectedKeys() {
+        return Array.from(answersEl.querySelectorAll('input[name="answer_' + idx + '"]:checked'))
+          .map(i => i.value);
+      }
+
+      function applyHighlight(q, selected) {
+        const correctSet = new Set(Array.isArray(q.correct) ? q.correct : []);
+        const labels = Array.from(answersEl.querySelectorAll('label.option'));
+        labels.forEach(lbl => {
+          const key = lbl.dataset.key;
+          const input = lbl.querySelector('input');
+          const chosen = input.checked;
+          const isCorrect = correctSet.has(key);
+
+          lbl.classList.remove('correct', 'incorrect-chosen', 'correct-missed');
+
+          if (isCorrect && chosen)       lbl.classList.add('correct');
+          else if (!isCorrect && chosen) lbl.classList.add('incorrect-chosen');
+          else if (isCorrect && !chosen) lbl.classList.add('correct-missed');
+
+          input.disabled = true; // lock choices after submitting
+        });
+      }
+
+      function render() {
+        const q = data.questions[idx];
+        const correctCount = Array.isArray(q.correct) ? q.correct.length : 0;
+        const multi = correctCount > 1;
+
+        qMetaEl.textContent = `Question ${idx + 1} of ${data.total}` + (q.key ? ` • ${q.key}` : "") + (multi ? ` • Select ${correctCount}` : "");
+        qTextEl.textContent = q.text || "(No text)";
+        answersEl.innerHTML = "";
+
+        // (Re)build answers
+        (q.answers || []).forEach(ans => {
+          const id = `ans_${idx}_${ans.key}`;
+          const label = document.createElement('label');
+          label.className = 'option';
+          label.dataset.key = ans.key;
+
+          const input = document.createElement('input');
+          input.type = multi ? "checkbox" : "radio";
+          input.name = "answer_" + idx;
+          input.value = ans.key;
+          input.id = id;
+
+          const textNode = document.createTextNode(` ${ans.key}. ${ans.text}`);
+
+          label.appendChild(input);
+          label.appendChild(textNode);
+          answersEl.appendChild(label);
+        });
+
+        // Restore previous state (if any)
+        const prev = progress.get(idx);
+        if (prev) {
+          // Re-check previous selections
+          prev.selected.forEach(k => {
+            const el = answersEl.querySelector(`input[name="answer_${idx}"][value="${k}"]`);
+            if (el) el.checked = true;
+          });
+          // Re-apply feedback and locking
+          applyHighlight(q, prev.selected);
+          statusEl.textContent = prev.correct
+            ? "Correct ✅"
+            : "Not quite ❌ — correct answer(s) highlighted.";
+          submitBtn.disabled = true;
+          nextBtn.disabled = idx >= data.total - 1;
+        } else {
+          // Fresh question
+          Array.from(answersEl.querySelectorAll('input')).forEach(i => i.disabled = false);
+          statusEl.textContent = "";
+          submitBtn.disabled = false;
+          nextBtn.disabled = true;         // cannot move on until submit
+        }
+
+        prevBtn.disabled = (idx === 0);
+      }
+
+      prevBtn.addEventListener('click', () => { if (idx > 0) { idx--; render(); } });
+      nextBtn.addEventListener('click', () => { if (idx < data.total - 1) { idx++; render(); } });
+
+      submitBtn.addEventListener('click', () => {
+        const q = data.questions[idx];
+        const selected = getSelectedKeys();
+        if (selected.length === 0) {
+          statusEl.textContent = "Please select at least one option.";
+          return;
+        }
+
+        const correct = Array.isArray(q.correct) ? q.correct : [];
+        const isCorrect = bySetEquality(selected.sort(), [...correct].sort());
+
+        applyHighlight(q, selected);
+        progress.set(idx, { selected, correct: isCorrect });
+
+        statusEl.textContent = isCorrect
+          ? "Correct ✅"
+          : "Not quite ❌ — correct answer(s) highlighted.";
+
+        submitBtn.disabled = true;
+        nextBtn.disabled = idx >= data.total - 1; // enable Next unless this is the last question
+      });
+
+      // Load questions
+      try {
+        const resp = await fetch(`/api/test/${encodeURIComponent(testId)}/questions`, { cache: "no-store" });
+        if (!resp.ok) {
+          statusEl.textContent = `Failed to load: ${resp.status} ${resp.statusText}`;
+          return;
+        }
+        data = await resp.json();
+        if (!data.questions || data.questions.length === 0) {
+          statusEl.textContent = "No questions found for this test.";
+          return;
+        }
+        cardEl.hidden = false;
+        render();
+      } catch (e) {
+        statusEl.textContent = "Error loading questions.";
+        console.error(e);
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,2023 @@
+{
+  "Q3": {
+    "text": "A project faces a number of issues that urgently must be solved. Which of the following issues should the project team address first?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Issues related to laws and regulations"
+      },
+      {
+        "key": "B",
+        "text": "Issues related to workflow function"
+      },
+      {
+        "key": "C",
+        "text": "Issues related to finance"
+      },
+      {
+        "key": "D",
+        "text": "Issues related to user access"
+      }
+    ],
+    "correct": [
+      "A"
+    ]
+  },
+  "Q4": {
+    "text": "The project manager asks a member of the team to launch an RFP for a major deliverable. Which of the following best describes what information the project manager is requesting?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Whether the vendors can lower the price of their proposals"
+      },
+      {
+        "key": "B",
+        "text": "General information about the different vendors that can provide the product"
+      },
+      {
+        "key": "C",
+        "text": "How different vendors plan to develop the needed product"
+      },
+      {
+        "key": "D",
+        "text": "The resources needed to develop the product"
+      }
+    ],
+    "correct": [
+      "B"
+    ]
+  },
+  "Q5": {
+    "text": "An IT infrastructure change request needs to be implemented in the production environment. Which of the following elements are the most important prerequisites? (Select two).",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Rollback plans"
+      },
+      {
+        "key": "B",
+        "text": "Project management plan"
+      },
+      {
+        "key": "C",
+        "text": "Deployment plan"
+      },
+      {
+        "key": "D",
+        "text": "Asset management plan"
+      },
+      {
+        "key": "E",
+        "text": "Communication plan"
+      },
+      {
+        "key": "F",
+        "text": "Resource management plan"
+      }
+    ],
+    "correct": [
+      "A",
+      "C"
+    ]
+  },
+  "Q6": {
+    "text": "While executing a smoke test after deployment, the team found a critical gap. Which of the following should the team revise?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Communication plan"
+      },
+      {
+        "key": "B",
+        "text": "Quality plan"
+      },
+      {
+        "key": "C",
+        "text": "Rollback plan"
+      },
+      {
+        "key": "D",
+        "text": "Testing plan"
+      }
+    ],
+    "correct": [
+      "D"
+    ]
+  },
+  "Q7": {
+    "text": "A project manager is working with the project team to bring the project planning phase to a close. As part of the closure process, the PMO requires an initial set of tasks, durations, predecessors, resources, and budgets against which the project will be evaluated upon completion. Which of the following would be most appropriate to supply to the PMO to satisfy the requirement?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Baseline"
+      },
+      {
+        "key": "B",
+        "text": "RBS"
+      },
+      {
+        "key": "C",
+        "text": "WBS"
+      },
+      {
+        "key": "D",
+        "text": "Milestones"
+      }
+    ],
+    "correct": [
+      "A"
+    ]
+  },
+  "Q8": {
+    "text": "A project’s team members work remotely in different time zones. Which of the following is the best way for the project manager to collaborate with the team?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Videoconference"
+      },
+      {
+        "key": "B",
+        "text": "Group chat"
+      },
+      {
+        "key": "C",
+        "text": "Email"
+      },
+      {
+        "key": "D",
+        "text": "Survey"
+      }
+    ],
+    "correct": [
+      "B"
+    ]
+  },
+  "Q9": {
+    "text": "Which of the following define an agile project approach? (Select two).",
+    "answers": [
+      {
+        "key": "A",
+        "text": "It is a sequential design process."
+      },
+      {
+        "key": "B",
+        "text": "It allows continuous requirements updates."
+      },
+      {
+        "key": "C",
+        "text": "It is structured and more expensive."
+      },
+      {
+        "key": "D",
+        "text": "It supports incremental deliveries."
+      },
+      {
+        "key": "E",
+        "text": "It has more certainty in the requirements and the solution."
+      },
+      {
+        "key": "F",
+        "text": "It involves the client not seeing results until the end of the project."
+      }
+    ],
+    "correct": [
+      "B",
+      "D"
+    ]
+  },
+  "Q10": {
+    "text": "A project manager wants to provide a visual representation of how a project is organized into tasks and how the tasks relate to each other. Which of the following would be the best option for the project manager to use?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Milestone chart"
+      },
+      {
+        "key": "B",
+        "text": "Gantt chart"
+      },
+      {
+        "key": "C",
+        "text": "PERT chart"
+      },
+      {
+        "key": "D",
+        "text": "Burndown chart"
+      }
+    ],
+    "correct": [
+      "B"
+    ]
+  },
+  "Q11": {
+    "text": "A project manager involved in a new project is facing challenges obtaining objectives from the marketing department. The marketing department will not provide sensitive data to the project manager. Which of the following actions should the project manager take next?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Create a change request"
+      },
+      {
+        "key": "B",
+        "text": "Conduct a stakeholder assessment"
+      },
+      {
+        "key": "C",
+        "text": "Register the occurrence in the issue log"
+      },
+      {
+        "key": "D",
+        "text": "Inform the project sponsor"
+      }
+    ],
+    "correct": [
+      "B"
+    ]
+  },
+  "Q12": {
+    "text": "The project team needs to know the number of transactions the new financial system can handle if the backup goes down. Which of the following best describes the type of testing needed?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Unit"
+      },
+      {
+        "key": "B",
+        "text": "Stress"
+      },
+      {
+        "key": "C",
+        "text": "Smoke"
+      },
+      {
+        "key": "D",
+        "text": "Performance"
+      }
+    ],
+    "correct": [
+      "D"
+    ]
+  },
+  "Q13": {
+    "text": "Which of the following best describes why a SaaS application might be used to provide a multiplatform service to a project management team?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "The SaaS application would provide additional computing resources, if needed by team members to complete tasks."
+      },
+      {
+        "key": "B",
+        "text": "The SaaS application would allow users to access a virtual desktop from anywhere in the world."
+      },
+      {
+        "key": "C",
+        "text": "The SaaS application would be available through any web browser that has an internet connection."
+      },
+      {
+        "key": "D",
+        "text": "The SaaS application would provide on-demand and scalable networking and storage resources."
+      }
+    ],
+    "correct": [
+      "C"
+    ]
+  },
+  "Q14": {
+    "text": "A project manager is responsible for implementing a large, centralized repository that stores raw information from various sources in a structured and organized way. Which of the following should the project manager implement?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Shared folder"
+      },
+      {
+        "key": "B",
+        "text": "Infrastructure"
+      },
+      {
+        "key": "C",
+        "text": "Multitiered architecture"
+      },
+      {
+        "key": "D",
+        "text": "Data warehouse"
+      }
+    ],
+    "correct": [
+      "D"
+    ]
+  },
+  "Q15": {
+    "text": "Which of the following cloud models would be the most appropriate for providing full application functionality to end users?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "IaaS"
+      },
+      {
+        "key": "B",
+        "text": "XaaS"
+      },
+      {
+        "key": "C",
+        "text": "PaaS"
+      },
+      {
+        "key": "D",
+        "text": "SaaS"
+      }
+    ],
+    "correct": [
+      "D"
+    ]
+  },
+  "Q16": {
+    "text": "During the lessons learned session, an agile project team identified that a WBS could have helped clarify the scope. Which of the following best describes the benefits of having a WBS completed during planning stages?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Determines the processes to be used during quality assurance"
+      },
+      {
+        "key": "B",
+        "text": "Facilitates the process of developing a schedule"
+      },
+      {
+        "key": "C",
+        "text": "Identifies the ground rules for operational handoff"
+      },
+      {
+        "key": "D",
+        "text": "Establishes the governance of a project"
+      }
+    ],
+    "correct": [
+      "B"
+    ]
+  },
+  "Q17": {
+    "text": "A project team has completed major deliverables. The project manager needs approval to proceed further. Which of the following meetings should the project manager set up in order to move forward?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Team touch point"
+      },
+      {
+        "key": "B",
+        "text": "Phase gate review"
+      },
+      {
+        "key": "C",
+        "text": "Ad hoc meeting"
+      },
+      {
+        "key": "D",
+        "text": "Project kickoff event"
+      }
+    ],
+    "correct": [
+      "B"
+    ]
+  },
+  "Q18": {
+    "text": "A project is behind schedule. Which of the following actions should a project manager take to meet the stated objectives and put the project back on schedule?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Leave the project"
+      },
+      {
+        "key": "B",
+        "text": "Add resources to work on project tasks"
+      },
+      {
+        "key": "C",
+        "text": "Redefine the project scope"
+      },
+      {
+        "key": "D",
+        "text": "Remove deliverables from the project"
+      }
+    ],
+    "correct": [
+      "B"
+    ]
+  },
+  "Q19": {
+    "text": "A development team was asked to add a new feature to an off-the-shelf solution that requires the integration of a recently released-to-market device. The CCB approved the request. Which of the following is the best approach to guarantee a fast integration of the device in the solution?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Rollback project"
+      },
+      {
+        "key": "B",
+        "text": "Knowledge base"
+      },
+      {
+        "key": "C",
+        "text": "Product training"
+      },
+      {
+        "key": "D",
+        "text": "Vendor support"
+      }
+    ],
+    "correct": [
+      "D"
+    ]
+  },
+  "Q20": {
+    "text": "A project manager is assigned multiple projects and is falling behind in preparing and distributing meeting minutes and action items. Which of the following should the project manager do?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Record the meetings for playback"
+      },
+      {
+        "key": "B",
+        "text": "Ask all team members to take notes"
+      },
+      {
+        "key": "C",
+        "text": "Hold meetings monthly instead of weekly"
+      },
+      {
+        "key": "D",
+        "text": "Assign a scribe to prepare the documents"
+      }
+    ],
+    "correct": [
+      "D"
+    ]
+  },
+  "Q21": {
+    "text": "A company is designing a new ERP system. The SOW includes modules for different departments. During a meeting, a stakeholder requests an additional feature. Which of the following actions should the project manager take next?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Document the change request in the change log"
+      },
+      {
+        "key": "B",
+        "text": "Communicate the change request to stakeholders"
+      },
+      {
+        "key": "C",
+        "text": "Determine the decision makers for the change request"
+      },
+      {
+        "key": "D",
+        "text": "Validate the change request"
+      }
+    ],
+    "correct": [
+      "A"
+    ]
+  },
+  "Q22": {
+    "text": "The client asks the project manager to establish a communication channel. The client wants to understand what is needed from them and to know the project's level of compliance with the budget. Which of the following best describes what the project manager should do to assist the client?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Grant the client access to the project repository"
+      },
+      {
+        "key": "B",
+        "text": "Create a chat to communicate in real time"
+      },
+      {
+        "key": "C",
+        "text": "Schedule a weekly status meeting"
+      },
+      {
+        "key": "D",
+        "text": "Send a weekly status report by email"
+      }
+    ],
+    "correct": [
+      "C"
+    ]
+  },
+  "Q23": {
+    "text": "Which of the following describes a characteristic of the waterfall approach?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Needs well-defined requirements to start development"
+      },
+      {
+        "key": "B",
+        "text": "Encourages early testing and validation"
+      },
+      {
+        "key": "C",
+        "text": "Produces incremental deliverables"
+      },
+      {
+        "key": "D",
+        "text": "Produces less-predictable results than other methodologies"
+      }
+    ],
+    "correct": [
+      "A"
+    ]
+  },
+  "Q24": {
+    "text": "A project sponsor requires a system that is capable of providing integrated management of all the business's core functions. Which of the following systems is the project sponsor describing?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "CMS"
+      },
+      {
+        "key": "B",
+        "text": "CRM"
+      },
+      {
+        "key": "C",
+        "text": "EDRMS"
+      },
+      {
+        "key": "D",
+        "text": "ERP"
+      }
+    ],
+    "correct": [
+      "D"
+    ]
+  },
+  "Q25": {
+    "text": "Which of the following best describes when a project team needs to collect and analyze large sets of data?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Data mining"
+      },
+      {
+        "key": "B",
+        "text": "Data classifying"
+      },
+      {
+        "key": "C",
+        "text": "Data scrubbing"
+      },
+      {
+        "key": "D",
+        "text": "Data warehousing"
+      }
+    ],
+    "correct": [
+      "A"
+    ]
+  },
+  "Q26": {
+    "text": "During the initiation phase, a stakeholder and the project manager discuss the business reasons and benefits of the project. The stakeholder requests these items be documented for approval. Which of the following should be used to document this information?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Statement of work"
+      },
+      {
+        "key": "B",
+        "text": "Business case"
+      },
+      {
+        "key": "C",
+        "text": "Requirements document"
+      },
+      {
+        "key": "D",
+        "text": "Work breakdown structure"
+      }
+    ],
+    "correct": [
+      "B"
+    ]
+  },
+  "Q27": {
+    "text": "A project manager is developing a project management plan. The resource assignments are complete. Which of the following steps should have been completed before completing the resource assignments?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Determine the budget considerations"
+      },
+      {
+        "key": "B",
+        "text": "Develop a kickoff presentation"
+      },
+      {
+        "key": "C",
+        "text": "Review the existing artifacts"
+      },
+      {
+        "key": "D",
+        "text": "Define the units of work"
+      }
+    ],
+    "correct": [
+      "D"
+    ]
+  },
+  "Q28": {
+    "text": "After releasing an application into production, a major defect is detected. The project team implements a work around that fixes the issue for now. Which of the following should the team do next?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Provide the change to the CCB"
+      },
+      {
+        "key": "B",
+        "text": "Perform root cause analysis"
+      },
+      {
+        "key": "C",
+        "text": "Escalate to the project steering committee"
+      },
+      {
+        "key": "D",
+        "text": "Update the risk register"
+      }
+    ],
+    "correct": [
+      "B"
+    ]
+  },
+  "Q29": {
+    "text": "The project manager is assessing the project team's skill set. Which of the following tools would help determine if the team is capable of accomplishing a project?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Team performance assessment"
+      },
+      {
+        "key": "B",
+        "text": "Contingency plan"
+      },
+      {
+        "key": "C",
+        "text": "Resource breakdown structure"
+      },
+      {
+        "key": "D",
+        "text": "Gap analysis"
+      }
+    ],
+    "correct": [
+      "A"
+    ]
+  },
+  "Q30": {
+    "text": "A team found a deficiency in an application and is proposing improvements, but the sponsor requests a business case. Which of the following best describes the intended objective of the business case?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "To identify the potential risk and issues for the project"
+      },
+      {
+        "key": "B",
+        "text": "To determine the timeline and budget of the project"
+      },
+      {
+        "key": "C",
+        "text": "To define the specific tasks required to create the project"
+      },
+      {
+        "key": "D",
+        "text": "To specify what problem is being solved by the project"
+      }
+    ],
+    "correct": [
+      "D"
+    ]
+  },
+  "Q31": {
+    "text": "As a result of an internal audit, a project manager executes an approved change from the CCB. Which of the following change control process actions should the project manager complete next?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Request the auditor to submit a change request"
+      },
+      {
+        "key": "B",
+        "text": "Document internal audit findings in the change control log"
+      },
+      {
+        "key": "C",
+        "text": "Ask the project team to evaluate the change"
+      },
+      {
+        "key": "D",
+        "text": "Validate the change was successfully implemented"
+      }
+    ],
+    "correct": [
+      "B"
+    ]
+  },
+  "Q32": {
+    "text": "An existing application that is highly utilized by clients is moving to a new release. Which of the following environments contains this application?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Development"
+      },
+      {
+        "key": "B",
+        "text": "Production"
+      },
+      {
+        "key": "C",
+        "text": "Testing"
+      },
+      {
+        "key": "D",
+        "text": "QA"
+      },
+      {
+        "key": "A",
+        "text": "Meet with the team and highlight the importance of change management"
+      },
+      {
+        "key": "B",
+        "text": "Roll back the process and submit a change request"
+      },
+      {
+        "key": "C",
+        "text": "Document the event as a lesson learned"
+      },
+      {
+        "key": "D",
+        "text": "Remove the team member who bypassed the CCB process"
+      }
+    ],
+    "correct": [
+      "B"
+    ]
+  },
+  "Q34": {
+    "text": "During project execution, the PM meets with stakeholders to identify training needs for the new product line. Which of the following activities does this describe?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "User acceptance testing"
+      },
+      {
+        "key": "B",
+        "text": "Tracking and reporting"
+      },
+      {
+        "key": "C",
+        "text": "Organizational change management"
+      },
+      {
+        "key": "D",
+        "text": "Phase gate review"
+      }
+    ],
+    "correct": [
+      "C"
+    ]
+  },
+  "Q35": {
+    "text": "A project manager needs to acquire software for a 15-member project team to use exclusively for three years. Given the following information:\n· Make ($90,000) \n· 5% chance: $10,000 needed for issue resolution\n· 95% chance: Works - no additional cost\n· Buy ($200,000) \n· 60% chance: $60,000 needed for customization\n· 40% chance: Works - no additional cost\n· Lease ($15,000 + $35/month/user) \n· 40% chance: $60,000 needed to customize\n· 60% chance: Works - no additional cost\n· Update ($60,000) \n· 80% chance: $10,000 needed for proper functionality\n· 20% chance: Works - no additional cost Which of the following options is the best for this scenario?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Make"
+      },
+      {
+        "key": "B",
+        "text": "Update"
+      },
+      {
+        "key": "C",
+        "text": "Buy"
+      },
+      {
+        "key": "D",
+        "text": "Lease"
+      }
+    ],
+    "correct": [
+      "B"
+    ]
+  },
+  "Q36": {
+    "text": "A team member is not completing deliverables on time or responding to emails while the project manager is on vacation. Which of the following actions should the technical lead take?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Inform all stakeholders"
+      },
+      {
+        "key": "B",
+        "text": "Update the issue register"
+      },
+      {
+        "key": "C",
+        "text": "Follow the escalation path"
+      },
+      {
+        "key": "D",
+        "text": "Initiate a change request"
+      }
+    ],
+    "correct": [
+      "C"
+    ]
+  },
+  "Q37": {
+    "text": "A project manager is revising the critical path during project execution. Which of the following best describes what the project manager is looking for?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "The key performance indicators that need to be addressed before the project closes"
+      },
+      {
+        "key": "B",
+        "text": "The cost and schedule performances that need to be completed on time"
+      },
+      {
+        "key": "C",
+        "text": "The tasks and their associated timelines needed to complete the project on time"
+      },
+      {
+        "key": "D",
+        "text": "The external dependencies of the tasks that need to be completed before the project closes"
+      }
+    ],
+    "correct": [
+      "C"
+    ]
+  },
+  "Q38": {
+    "text": "Some project deliverables are behind schedule because adequate resources are not available to finish tasks in the set timeline. Which of the following should the project manager use to document this information?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Time tracking tools"
+      },
+      {
+        "key": "B",
+        "text": "Issue log"
+      },
+      {
+        "key": "C",
+        "text": "Status report"
+      },
+      {
+        "key": "D",
+        "text": "Task board"
+      }
+    ],
+    "correct": [
+      "B"
+    ]
+  },
+  "Q39": {
+    "text": "An existing application that is highly utilized by clients is moving to a new release. Which of the following environments contains this application?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Development"
+      },
+      {
+        "key": "B",
+        "text": "Production"
+      },
+      {
+        "key": "C",
+        "text": "Testing"
+      },
+      {
+        "key": "D",
+        "text": "QA"
+      }
+    ],
+    "correct": [
+      "B"
+    ]
+  },
+  "Q40": {
+    "text": "After new capabilities were deployed in a system, issues with preexisting capabilities were reported. Which of the following testing cycles should be used to prevent this issue?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Performance testing"
+      },
+      {
+        "key": "B",
+        "text": "User acceptance testing"
+      },
+      {
+        "key": "C",
+        "text": "Stress testing"
+      },
+      {
+        "key": "D",
+        "text": "Regression testing"
+      }
+    ],
+    "correct": [
+      "D"
+    ]
+  },
+  "Q41": {
+    "text": "Several months after a project has ended, a project team member is still charging time to the project and is unable to charge time to new projects. Which of the following did the project manager neglect to do?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Remove the team member’s access"
+      },
+      {
+        "key": "B",
+        "text": "Release the project resources"
+      },
+      {
+        "key": "C",
+        "text": "Collect the stakeholders’ feedback"
+      },
+      {
+        "key": "D",
+        "text": "Have the closeout report approved"
+      }
+    ],
+    "correct": [
+      "A"
+    ]
+  },
+  "Q42": {
+    "text": "A team has just finished a major stage of a project. The project manager now has to evaluate the work completed up to this point, what tasks still need to be completed, and reassess risks and scope. Which of the following best describes what the project manager should perform?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Gap analysis"
+      },
+      {
+        "key": "B",
+        "text": "Work breakdown structure"
+      },
+      {
+        "key": "C",
+        "text": "External status report"
+      },
+      {
+        "key": "D",
+        "text": "Phase gate review"
+      }
+    ],
+    "correct": [
+      "D"
+    ]
+  },
+  "Q43": {
+    "text": "Which of the following would help the project manager to create a SOW for the vendor? (Select two).",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Expected outcomes"
+      },
+      {
+        "key": "B",
+        "text": "Operational expenses"
+      },
+      {
+        "key": "C",
+        "text": "Schedule period"
+      },
+      {
+        "key": "D",
+        "text": "Risk analysis"
+      },
+      {
+        "key": "E",
+        "text": "Issue description"
+      },
+      {
+        "key": "F",
+        "text": "Status report"
+      }
+    ],
+    "correct": [
+      "A",
+      "C"
+    ]
+  },
+  "Q44": {
+    "text": "During the initiation phase of a project, the sponsor asks the project manager for documentation that will sell the project to other stakeholders and clearly explain the objectives, scope, and success measurements. Which of the following should the project manager prepare?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Communication plan"
+      },
+      {
+        "key": "B",
+        "text": "Scope document"
+      },
+      {
+        "key": "C",
+        "text": "Project charter"
+      },
+      {
+        "key": "D",
+        "text": "Records management plan"
+      }
+    ],
+    "correct": [
+      "C"
+    ]
+  },
+  "Q45": {
+    "text": "A PM is concerned with the organization’s intellectual property and wants to implement new physical security measures to better protect trade secrets. Which of the following is the best action to take?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Utilize biometrics"
+      },
+      {
+        "key": "B",
+        "text": "Restrict removable media"
+      },
+      {
+        "key": "C",
+        "text": "Install security cameras"
+      },
+      {
+        "key": "D",
+        "text": "Upgrade access control"
+      }
+    ],
+    "correct": [
+      "A"
+    ]
+  },
+  "Q46": {
+    "text": "Project stakeholders are concerned that a project might not finish on time due to previous slippage. Which of the following is the best way for the project manager to determine how much longer the project will take, assuming the project team will continue to work at the current production rate?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Estimate by using the baseline divided by the schedule performance index for critical path tasks"
+      },
+      {
+        "key": "B",
+        "text": "Report the budgeted cost of work scheduled and the budgeted cost of work performed"
+      },
+      {
+        "key": "C",
+        "text": "Ask an external consultant for their projection based on experience and industry standards"
+      },
+      {
+        "key": "D",
+        "text": "Assess the schedule reserves to determine if it is adequate for the remaining risk"
+      }
+    ],
+    "correct": [
+      "A"
+    ]
+  },
+  "Q47": {
+    "text": "Which of the following should a project manager consult when deciding how to send updates regarding deliverables?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Dashboard"
+      },
+      {
+        "key": "B",
+        "text": "Status report"
+      },
+      {
+        "key": "C",
+        "text": "Meeting minutes"
+      },
+      {
+        "key": "D",
+        "text": "Communication plan"
+      }
+    ],
+    "correct": [
+      "D"
+    ]
+  },
+  "Q48": {
+    "text": "Which of the following is the next action a project manager should take once all deliverables for a project are completed?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Start the project closure"
+      },
+      {
+        "key": "B",
+        "text": "Perform the quality audit review"
+      },
+      {
+        "key": "C",
+        "text": "Ask the customer for additional information"
+      },
+      {
+        "key": "D",
+        "text": "Deliver training to the operations team"
+      }
+    ],
+    "correct": [
+      "A"
+    ]
+  },
+  "Q49": {
+    "text": "Average number of defects\nAverage number of extra hours worked",
+    "answers": [
+      {
+        "key": "A",
+        "text": "No correlation exists between the extra hours worked and the number of defects in the code"
+      },
+      {
+        "key": "B",
+        "text": "A positive correlation exists between the extra hours worked and the number of defects in the code"
+      },
+      {
+        "key": "C",
+        "text": "A non-linear correlation exists between the extra hours worked and the number of defects in the code"
+      },
+      {
+        "key": "D",
+        "text": "A negative correlation exists between the extra hours worked and the number of defects in the code"
+      }
+    ],
+    "correct": [
+      "B",
+      "A"
+    ]
+  },
+  "Q50": {
+    "text": "A project manager is receiving reports of the actual project expenditures and, based on this information, is making adjustments to the budget. In which of the following phases does this occur?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Planning"
+      },
+      {
+        "key": "B",
+        "text": "Closure"
+      },
+      {
+        "key": "C",
+        "text": "Initiation"
+      },
+      {
+        "key": "D",
+        "text": "Execution Answer:"
+      },
+      {
+        "key": "D",
+        "text": "Execution"
+      }
+    ],
+    "correct": [
+      "D"
+    ]
+  },
+  "Q51": {
+    "text": "Defects associated with project deliverables have been reported. The project team needs to find the cause of the defects. Which of the following tools should the project team use to find the cause?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Kanban board"
+      },
+      {
+        "key": "B",
+        "text": "Pareto chart"
+      },
+      {
+        "key": "C",
+        "text": "Ishikawa diagram"
+      },
+      {
+        "key": "D",
+        "text": "Decision tree Answer:"
+      },
+      {
+        "key": "C",
+        "text": "Ishikawa diagram"
+      }
+    ],
+    "correct": [
+      "C"
+    ]
+  },
+  "Q52": {
+    "text": "A project manager reviews the following network diagram to determine the delivery date for an in- development product\nA project manager reviews the following network diagram to determine the delivery date for an in-development product: The project manager needs to identify the shortest path to complete delivery. Which of the following is the correct path?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "A-B-C-F-L"
+      },
+      {
+        "key": "B",
+        "text": "A-B-C-E-H-K-L"
+      },
+      {
+        "key": "C",
+        "text": "A-B-C-E-I-K-L"
+      },
+      {
+        "key": "D",
+        "text": "A-B-D-G-J-L"
+      }
+    ],
+    "correct": [
+      "A"
+    ]
+  },
+  "Q53": {
+    "text": "Ateam has updated a Gantt chart for an in-progress project The project manager evaluates the performance af the project based on the following visualization\nWhich of the following can be inferred?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "The project will be completed on time."
+      },
+      {
+        "key": "B",
+        "text": "Task D must be reworked."
+      },
+      {
+        "key": "C",
+        "text": "Task B needs to be finished before task C starts."
+      },
+      {
+        "key": "D",
+        "text": "The project is over budget and behind schedule."
+      },
+      {
+        "key": "A",
+        "text": "Whiteboard"
+      },
+      {
+        "key": "B",
+        "text": "Wiki knowledge base"
+      },
+      {
+        "key": "C",
+        "text": "Content management system"
+      },
+      {
+        "key": "D",
+        "text": "Workflow platform Answer:"
+      },
+      {
+        "key": "B",
+        "text": "Wiki knowledge base"
+      }
+    ],
+    "correct": [
+      "D"
+    ]
+  },
+  "Q54": {
+    "text": "Given the code complexity vs. bug count information in the following graph”\nWhich of the following is the best action for the team to take?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Increase the coding members."
+      },
+      {
+        "key": "B",
+        "text": "Improve the code reviews."
+      },
+      {
+        "key": "C",
+        "text": "Simplify the code."
+      },
+      {
+        "key": "D",
+        "text": "Perform code testing"
+      }
+    ],
+    "correct": [
+      "C"
+    ]
+  },
+  "Q55": {
+    "text": "The project manager asks the project scheduler to create a PERT chart. Which of the following best describes the reason for this request?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "To display contingency activities and associated buffer"
+      },
+      {
+        "key": "B",
+        "text": "To ensure all project tasks are assigned to a resource"
+      },
+      {
+        "key": "C",
+        "text": "To provide senior management a shortlist of important dates"
+      },
+      {
+        "key": "D",
+        "text": "To incorporate multiple time estimates for activities"
+      }
+    ],
+    "correct": [
+      "D"
+    ]
+  },
+  "Q57": {
+    "text": "A project manager is reviewing sprint performance in a retrospective meeting. Given the following chart: Which of the following sprints shows the highest velocity?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Sprint 1"
+      },
+      {
+        "key": "B",
+        "text": "Sprint 2"
+      },
+      {
+        "key": "C",
+        "text": "Sprint 3"
+      },
+      {
+        "key": "D",
+        "text": "Sprint 4"
+      },
+      {
+        "key": "E",
+        "text": "Sprint 5"
+      }
+    ],
+    "correct": [
+      "A"
+    ]
+  },
+  "Q58": {
+    "text": "A project team is entering the closing phase and wants to learn what has and has not gone well during the project. Which of the following best describes what is taking place?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Feedback collection"
+      },
+      {
+        "key": "B",
+        "text": "Project sign-off"
+      },
+      {
+        "key": "C",
+        "text": "Project closeout report"
+      },
+      {
+        "key": "D",
+        "text": "Deliverables validation"
+      }
+    ],
+    "correct": [
+      "A"
+    ]
+  },
+  "Q59": {
+    "text": "A project manager decides to contract the development of an application through a traditional procurement process. Which of the following documents should the project manager complete first?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "RFP"
+      },
+      {
+        "key": "B",
+        "text": "RFB"
+      },
+      {
+        "key": "C",
+        "text": "RFI"
+      },
+      {
+        "key": "D",
+        "text": "RFQ"
+      }
+    ],
+    "correct": [
+      "A"
+    ]
+  },
+  "Q60": {
+    "text": "Which of the following can be used to determine whether a sample product is within an acceptable range?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Scatter diagram"
+      },
+      {
+        "key": "B",
+        "text": "Velocity chart"
+      },
+      {
+        "key": "C",
+        "text": "Control chart"
+      },
+      {
+        "key": "D",
+        "text": "Fishbone diagram"
+      }
+    ],
+    "correct": [
+      "C"
+    ]
+  },
+  "Q61": {
+    "text": "The goal of a project is to fulfill specific technical features requested by customers. Which of the following actions should the product owner take?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Define the success criteria"
+      },
+      {
+        "key": "B",
+        "text": "Create a communication plan."
+      },
+      {
+        "key": "C",
+        "text": "Use a task board."
+      },
+      {
+        "key": "D",
+        "text": "Perform a root cause analysis."
+      }
+    ],
+    "correct": [
+      "A"
+    ]
+  },
+  "Q62": {
+    "text": "A company purchases new software. The project manager needs to present the new software's features to the stakeholders. Which of the following meeting types should the project manager and stakeholders have?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Status"
+      },
+      {
+        "key": "B",
+        "text": "Focus"
+      },
+      {
+        "key": "C",
+        "text": "Brainstorming"
+      },
+      {
+        "key": "D",
+        "text": "Informative"
+      }
+    ],
+    "correct": [
+      "D"
+    ]
+  },
+  "Q63": {
+    "text": "A project team is working on relating the client's needs to test scenarios, test results, and any issues that might arise. Which of the following is the best tool to collect this information?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Work breakdown structure"
+      },
+      {
+        "key": "B",
+        "text": "Statement of work"
+      },
+      {
+        "key": "C",
+        "text": "Responsibility assignment matrix"
+      },
+      {
+        "key": "D",
+        "text": "Requirements Traceability Matrix"
+      }
+    ],
+    "correct": [
+      "D"
+    ]
+  },
+  "Q64": {
+    "text": "A project manager wrote the project's requirements, which led to the final result not meeting stakeholder expectations. Which of the following roles was most likely missing from the project?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Developer"
+      },
+      {
+        "key": "B",
+        "text": "Tester"
+      },
+      {
+        "key": "C",
+        "text": "Architect"
+      },
+      {
+        "key": "D",
+        "text": "Business analyst"
+      }
+    ],
+    "correct": [
+      "D"
+    ]
+  },
+  "Q65": {
+    "text": "A project sponsor tells the project manager that new regulatory environment changes are coming in the next month. Which of the following should the project manager do next?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Register the issue in the issue log."
+      },
+      {
+        "key": "B",
+        "text": "Provide the change to the CCB."
+      },
+      {
+        "key": "C",
+        "text": "Implement a work-around."
+      },
+      {
+        "key": "D",
+        "text": "Add risk to the risk register."
+      }
+    ],
+    "correct": [
+      "D"
+    ]
+  },
+  "Q66": {
+    "text": "Which of the following can be used to determine whether a sample product is within an acceptable range?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Scatter diagram"
+      },
+      {
+        "key": "B",
+        "text": "Velocity chart"
+      },
+      {
+        "key": "C",
+        "text": "Control chart"
+      },
+      {
+        "key": "D",
+        "text": "Fishbone diagram"
+      }
+    ],
+    "correct": [
+      "C"
+    ]
+  },
+  "Q67": {
+    "text": "A project manager is informed that the organization is being acquired by a larger company and the current project could be canceled. Which of the following risk management strategies should be applied?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Mitigate"
+      },
+      {
+        "key": "B",
+        "text": "Transfer"
+      },
+      {
+        "key": "C",
+        "text": "Accept"
+      },
+      {
+        "key": "D",
+        "text": "Avoid"
+      }
+    ],
+    "correct": [
+      "C"
+    ]
+  },
+  "Q68": {
+    "text": "A project team is implementing a new electronic health record platform in a hospital. Which of the following data confidentiality elements is relevant?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "PII"
+      },
+      {
+        "key": "B",
+        "text": "NDA"
+      },
+      {
+        "key": "C",
+        "text": "PCI"
+      },
+      {
+        "key": "D",
+        "text": "MOU"
+      },
+      {
+        "key": "E",
+        "text": "CI/CD"
+      }
+    ],
+    "correct": [
+      "A"
+    ]
+  },
+  "Q69": {
+    "text": "A risk that was identified and evaluated during the project planning phase has turned into an issue during execution. Which of the following best describes what should be done?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Register the change request."
+      },
+      {
+        "key": "B",
+        "text": "Implement the work-around."
+      },
+      {
+        "key": "C",
+        "text": "Execute the contingency plan."
+      },
+      {
+        "key": "D",
+        "text": "Escalate to stakeholders. Answer:"
+      },
+      {
+        "key": "C",
+        "text": "Execute the contingency plan."
+      }
+    ],
+    "correct": [
+      "C"
+    ]
+  },
+  "Q70": {
+    "text": "A client requested a new product but does not have the final requirements. Which of the following methodologies would the project manager most likely use?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "SDLC"
+      },
+      {
+        "key": "B",
+        "text": "Agile"
+      },
+      {
+        "key": "C",
+        "text": "Incremental"
+      },
+      {
+        "key": "D",
+        "text": "Waterfall"
+      }
+    ],
+    "correct": [
+      "B"
+    ]
+  },
+  "Q71": {
+    "text": "Which of the following best describes the role of a PM for a CRM system?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "To track sales"
+      },
+      {
+        "key": "B",
+        "text": "To store customer information"
+      },
+      {
+        "key": "C",
+        "text": "To implement new features"
+      },
+      {
+        "key": "D",
+        "text": "To pay vendors"
+      }
+    ],
+    "correct": [
+      "A"
+    ]
+  },
+  "Q72": {
+    "text": "The project team is preparing to upgrade the organization's servers to comply with company standards. Which of the following should the team do first?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Develop an SOW"
+      },
+      {
+        "key": "B",
+        "text": "Prepare an issue log"
+      },
+      {
+        "key": "C",
+        "text": "Assess the compatibility"
+      },
+      {
+        "key": "D",
+        "text": "Create a rollback plan"
+      }
+    ],
+    "correct": [
+      "A"
+    ]
+  },
+  "Q73": {
+    "text": "Which of the following is the best example of CapEx?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Taxes"
+      },
+      {
+        "key": "B",
+        "text": "Vehicles"
+      },
+      {
+        "key": "C",
+        "text": "Salaries"
+      },
+      {
+        "key": "D",
+        "text": "Utilities"
+      }
+    ],
+    "correct": [
+      "B"
+    ]
+  },
+  "Q74": {
+    "text": "A project manager operating within a functional organizational structure is trying to avoid a project roadblock due to a mobilization fee that has not been paid to a contractor. Which of the following should the project manager do?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Authorize payment from the contingency budget"
+      },
+      {
+        "key": "B",
+        "text": "Follow up on the payment request with the payable clerk"
+      },
+      {
+        "key": "C",
+        "text": "Negotiate with the contractor to be paid later in the project"
+      },
+      {
+        "key": "D",
+        "text": "Escalate the issue to the financial controller"
+      }
+    ],
+    "correct": [
+      "B"
+    ]
+  },
+  "Q75": {
+    "text": "A project manager must report any differences in time taken by team members when testing similar code during the execution phase. Which of the following data points can the project manager use to collect this information?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Task end date for testing tasks"
+      },
+      {
+        "key": "B",
+        "text": "Story value for cloud tasks"
+      },
+      {
+        "key": "C",
+        "text": "Epic end dates"
+      },
+      {
+        "key": "D",
+        "text": "Story points for QA tasks"
+      }
+    ],
+    "correct": [
+      "A"
+    ]
+  },
+  "Q76": {
+    "text": "A project manager is leading a global project team that has major cultural differences. Which of the following best describes what the project manager should do to improve the team’s collaboration and remove barriers? (Select two).",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Provide cross-cultural training to remove unconscious biases"
+      },
+      {
+        "key": "B",
+        "text": "Utilize instant messaging and email for non-critical information"
+      },
+      {
+        "key": "C",
+        "text": "Schedule video calls to promote real-time conversations"
+      },
+      {
+        "key": "D",
+        "text": "Establish high security systems for those team members in different countries"
+      },
+      {
+        "key": "E",
+        "text": "Provide foreign languages courses for the entire team"
+      },
+      {
+        "key": "F",
+        "text": "Schedule an informal, in-person meeting once a week"
+      }
+    ],
+    "correct": [
+      "A"
+    ]
+  },
+  "Q77": {
+    "text": "Which of the following best represents the project impact to a company’s brand value?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "The project is compliant with local and state laws and becomes the standard for new projects"
+      },
+      {
+        "key": "B",
+        "text": "The project promotes new initiatives to expand its benefit to other communities"
+      },
+      {
+        "key": "C",
+        "text": "The project exceeds the sales quota for the third quarter and raises the bar for next periods"
+      },
+      {
+        "key": "D",
+        "text": "The project meets the expected milestones and finishes on time and within budget"
+      }
+    ],
+    "correct": [
+      "A"
+    ]
+  },
+  "Q78": {
+    "text": "A project manager is leading a team to develop a company website with five active pages. The client asks the project sponsor to extend the website to eight pages. The sponsor agrees. Which of the following is the most likely risk?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Capital expenditure"
+      },
+      {
+        "key": "B",
+        "text": "Gold plating"
+      },
+      {
+        "key": "C",
+        "text": "Scope creep"
+      },
+      {
+        "key": "D",
+        "text": "Resource sharing"
+      }
+    ],
+    "correct": [
+      "C"
+    ]
+  },
+  "Q79": {
+    "text": "Which of the following can help identify opportunities for future improvement following the successful closure of a project?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Contract review"
+      },
+      {
+        "key": "B",
+        "text": "Archived documents"
+      },
+      {
+        "key": "C",
+        "text": "Postmortem"
+      },
+      {
+        "key": "D",
+        "text": "Project rewards"
+      }
+    ],
+    "correct": [
+      "C"
+    ]
+  },
+  "Q80": {
+    "text": "A project manager is beginning a new project that will include a high number of complex deliverables. Which of the following is the best to use to track deliverables that are yet to be completed?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Resource management system"
+      },
+      {
+        "key": "B",
+        "text": "Issue log"
+      },
+      {
+        "key": "C",
+        "text": "Ticketing system"
+      },
+      {
+        "key": "D",
+        "text": "Backlog"
+      }
+    ],
+    "correct": [
+      "D"
+    ]
+  },
+  "Q81": {
+    "text": "A project team is working in an agile environment. Which of the following is the most accurate timing for communication with stakeholders?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Once all of the features have been deployed"
+      },
+      {
+        "key": "B",
+        "text": "Daily to discuss risks, issues, and status updates"
+      },
+      {
+        "key": "C",
+        "text": "Every week to provide status updates"
+      },
+      {
+        "key": "D",
+        "text": "Incrementally as features are ready"
+      }
+    ],
+    "correct": [
+      "D"
+    ]
+  },
+  "Q82": {
+    "text": "A project manager learns that a handful of resources from the project were pulled off the project to work on a higher priority project. The project manager had previously captured this information based on indicators of this potential change. Which of the following is the sequence of these events?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Issue, issue"
+      },
+      {
+        "key": "B",
+        "text": "Issue, risk"
+      },
+      {
+        "key": "C",
+        "text": "Risk, issue"
+      },
+      {
+        "key": "D",
+        "text": "Risk, risk"
+      }
+    ],
+    "correct": [
+      "B"
+    ]
+  },
+  "Q83": {
+    "text": "An environmental organization wants to acquire a manufacturing company. Which of the following artifacts from the manufacturing company should the project team review before the kickoff? (Select two).",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Collaboration system"
+      },
+      {
+        "key": "B",
+        "text": "Project schedule"
+      },
+      {
+        "key": "C",
+        "text": "Project charter"
+      },
+      {
+        "key": "D",
+        "text": "Corporate values"
+      },
+      {
+        "key": "E",
+        "text": "Mission statement"
+      },
+      {
+        "key": "F",
+        "text": "Contingency plan"
+      }
+    ],
+    "correct": [
+      "C",
+      "E"
+    ]
+  },
+  "Q84": {
+    "text": "A project team is developing an application that will allocate a building's parking spaces. The building owner does not agree with using corporate colors in the application and has blocked the release of the beta version for testing. Which of the following best describes what the project manager should have done in the initiation phase to prevent this issue?",
+    "answers": [
+      {
+        "key": "A",
+        "text": "Review of existing artifacts"
+      },
+      {
+        "key": "B",
+        "text": "Development of an issue log"
+      },
+      {
+        "key": "C",
+        "text": "Identification and assessment of stakeholders"
+      },
+      {
+        "key": "D",
+        "text": "Establishment of accepted communication channels"
+      }
+    ],
+    "correct": [
+      "C"
+    ]
+  }
+}
